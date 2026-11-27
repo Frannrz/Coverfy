@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Playlists personales / datos locales
+*.csv
+
+# Por si luego generas un .exe con PyInstaller
+build/
+dist/
+*.spec
